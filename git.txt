@@ -1,0 +1,12 @@
+Important Git Commnnds
+
+* git config
+* git status
+* git init
+* git add
+* git commit -m
+* git log --oneline
+* git clone
+* git pull
+* git remote
+* git reset --hard 
